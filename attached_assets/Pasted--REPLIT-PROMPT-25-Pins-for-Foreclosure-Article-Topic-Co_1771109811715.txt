@@ -1,0 +1,90 @@
+# REPLIT PROMPT — 25 Pins for Foreclosure Article
+# Topic Code: foreclosure
+# Blog URL: https://blog.thepropertyfather.com/facing-foreclosure-long-island/
+# Board: Foreclosure Help Long Island
+# Filename Pattern: tpf_foreclosure_01.jpg through tpf_foreclosure_25.jpg
+
+---
+
+## PIN CONFIGS
+
+Generate 25 unique pins at 1000x1500px. Each pin gets a different background image and overlay style. Logo in corner, footer with thepropertyfather.com | (516) 548-6558.
+
+### Image Suggestions (download 25 different images):
+- Foreclosure notice or default letter on a table
+- Stressed homeowner looking at paperwork
+- Courthouse entrance or courtroom hallway
+- House with overgrown lawn and neglected exterior
+- Bank or mortgage documents spread on desk
+- For Sale sign with "Bank Owned" or auction notice
+- Gavel on legal documents
+- Family packing boxes in a hurry
+- Calculator with mortgage statement
+- Empty house interior with moving boxes
+- Person at a desk reviewing financial documents
+- Front door of suburban home with lock box
+- Legal paperwork with pen and signature line
+- Suburban Long Island neighborhood aerial view
+- Housing counselor meeting with homeowner
+- Mailbox with overdue notices
+- Credit score gauge or report graphic
+- Couple discussing finances at kitchen table
+- Real estate attorney at conference table
+- House keys and mortgage payoff check
+- Auction podium or bidding scene
+- Calendar with deadline marked
+- Equity calculation on whiteboard
+- Handshake at closing table
+- Suburban house with warm light at golden hour
+
+### Overlay Styles (rotate through these):
+1. Full dark overlay (60% opacity)
+2. Bottom gradient (transparent top to dark bottom)
+3. Top gradient (dark top to transparent bottom)
+4. Center bar (dark horizontal band across middle)
+5. Left gradient (dark left to transparent right)
+6. Bottom bar (solid dark bar bottom third)
+
+### Pin Headlines:
+
+| # | Filename | Headline | Overlay |
+|---|----------|----------|---------|
+| 01 | tpf_foreclosure_01 | Facing Foreclosure\non Long Island?\nHere Are Your Options | full_dark |
+| 02 | tpf_foreclosure_02 | The 90-Day\nPre-Foreclosure Notice\nWhat It Means for You | bottom_gradient |
+| 03 | tpf_foreclosure_03 | How Long Does\nForeclosure Take\nin New York? | top_gradient |
+| 04 | tpf_foreclosure_04 | RPAPL 1304\nYour Rights Before\nForeclosure in NY | center_bar |
+| 05 | tpf_foreclosure_05 | Mandatory Settlement\nConference\nWhat Happens in Court | left_gradient |
+| 06 | tpf_foreclosure_06 | Sell Before Foreclosure\nand Protect\nYour Credit | bottom_bar |
+| 07 | tpf_foreclosure_07 | Loan Modification\nvs Selling\nWhat Is the Better Option? | full_dark |
+| 08 | tpf_foreclosure_08 | Suffolk County\nForeclosure Filings\nWhat Homeowners Should Know | bottom_gradient |
+| 09 | tpf_foreclosure_09 | Can You Stop\nForeclosure by Selling\nYour House for Cash? | top_gradient |
+| 10 | tpf_foreclosure_10 | Chapter 13 Bankruptcy\nvs Cash Sale\nDuring Foreclosure | center_bar |
+| 11 | tpf_foreclosure_11 | Nassau County\nHomeowners Facing\nForeclosure Your Options | left_gradient |
+| 12 | tpf_foreclosure_12 | How Foreclosure\nAffects Your\nCredit Score | bottom_bar |
+| 13 | tpf_foreclosure_13 | What Is a Lis Pendens\nand Why Does\nIt Matter? | full_dark |
+| 14 | tpf_foreclosure_14 | You Have More Time\nThan You Think\nNY Foreclosure Timeline | bottom_gradient |
+| 15 | tpf_foreclosure_15 | Reinstatement\nPaying Your Way Out\nof Foreclosure | top_gradient |
+| 16 | tpf_foreclosure_16 | Forbearance and\nRepayment Plans\nDuring Foreclosure | center_bar |
+| 17 | tpf_foreclosure_17 | Selling in\nPre-Foreclosure Keeps\nEquity in Your Pocket | left_gradient |
+| 18 | tpf_foreclosure_18 | Free Housing Counseling\nfor Long Island\nHomeowners | bottom_bar |
+| 19 | tpf_foreclosure_19 | Cash Sale vs\nShort Sale\nDuring Foreclosure | full_dark |
+| 20 | tpf_foreclosure_20 | What Happens After\na Foreclosure Judgment\nin New York | bottom_gradient |
+| 21 | tpf_foreclosure_21 | Do Not Ignore\nForeclosure Papers\nThey Protect Your Rights | top_gradient |
+| 22 | tpf_foreclosure_22 | How Much Equity\nDo You Have?\nCheck Before Deciding | center_bar |
+| 23 | tpf_foreclosure_23 | Foreclosure\nWaiting Periods\nHow Long Before You Buy Again | left_gradient |
+| 24 | tpf_foreclosure_24 | We Help Long Island\nHomeowners Facing\nForeclosure | bottom_bar |
+| 25 | tpf_foreclosure_25 | The Property Father\nCash Offers to\nStop Foreclosure | full_dark |
+
+---
+
+## NINJA PINNER CSV
+
+The Ninja Pinner file is pre-built at `ninja_pinner_tpf_foreclosure.csv`. Format:
+- 9 comma-delimited double-quoted fields
+- No hashtags anywhere
+- Descriptions are 5 keyword phrases separated by periods
+- Alt text hand-written, unique per pin, under 125 characters
+- Board: "Foreclosure Help Long Island" for all 25
+- Date and time fields are EMPTY (no scheduling)
+
+Generate the 25 pin images, save as tpf_foreclosure_01.jpg through tpf_foreclosure_25.jpg in the /pins/ directory.

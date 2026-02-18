@@ -1,0 +1,148 @@
+# REPLIT PROMPT: Pinterest Pin Generator for CRST Postcard Content Cluster
+
+## CRITICAL REQUIREMENTS - READ FIRST
+
+You are creating Pinterest pins for a direct mail/printing company. This must work in ONE batch with ZERO errors.
+
+**DO NOT:**
+- Ask clarifying questions - everything you need is below
+- Create partial outputs - complete ALL 69 pins
+- Deviate from the CSV format - Ninja Pinner will reject malformed files
+- Use generic stock photo aesthetics - pins must be scroll-stopping
+
+**DO:**
+- Generate all 69 pins (23 URLs × 3 pins each)
+- Output ONE complete CSV file ready for Ninja Pinner import
+- Create visually distinct pins for each URL (3 different designs per article)
+- Include all required fields in exact format specified
+
+---
+
+## OUTPUT SPECIFICATIONS
+
+### Image Requirements
+- **Dimensions:** 1000 × 1500 pixels (Pinterest optimal 2:3 ratio)
+- **Format:** PNG or JPG
+- **File naming:** `pin_[number]_[slug].png` (e.g., `pin_01_gym-membership.png`)
+- **Style:** Bold, eye-catching, scroll-stopping - NOT generic corporate
+- **NO TEXT ON IMAGES:** Do not add any text, headlines, or words to the images - images only, no overlays. Text will be added separately via Pinterest title/description.
+- **Branding:** NO logos or watermarks on images
+
+### Visual Style Guidelines
+- Target audience: Female business owners/decision-makers (Pinterest is 60-70% women)
+- Use warm, inviting colors - avoid cold corporate blue/gray
+- Include relevant imagery (postcards, mailboxes, happy customers, business scenarios)
+- **NO TEXT OR WORDS ON IMAGES** - pure visual only, let the imagery tell the story
+- Each of the 3 pins per URL should have DIFFERENT:
+  - Color schemes
+  - Visual compositions
+  - Imagery/scenes
+
+---
+
+## TXT OUTPUT FORMAT (NINJA PINNER)
+
+The TXT file must have this EXACT header and format (comma-separated, will be saved as .txt then converted to .csv later):
+
+```
+"filepath","url","title","description","board","alt_text"
+```
+
+**Field specifications:**
+- `filepath`: Local path where image will be saved (use: `C:\Users\bryan_57mqris\OneDrive\Desktop\Pins\[filename]`)
+- `url`: The destination blog URL (provided below)
+- `title`: Pinterest pin title (max 100 characters, keyword-rich)
+- `description`: Pin description (max 500 characters, include keywords + CTA)
+- `board`: One of the approved boards listed below
+- `alt_text`: Accessibility description of the image
+
+### Approved Pinterest Boards (rotate through these):
+1. Direct Mail Marketing Tips
+2. Direct Mail for Small Business
+3. Direct Mail Design Ideas
+4. Direct Mail That Actually Works
+5. Direct Mail vs Digital Marketing
+
+---
+
+## THE 23 URLS - CREATE 3 PINS EACH (69 TOTAL)
+
+| # | URL | Topic Focus | Pin Angle Ideas |
+|---|-----|-------------|-----------------|
+| 1 | https://blog.crst.net/postcard-printing-for-gym-membership-campaigns | Gym/fitness marketing | New year resolutions, membership drives, class promos |
+| 2 | https://blog.crst.net/cheap-postcard-printing-for-nonprofits | Nonprofit budgets | Donation drives, volunteer recruitment, event promotion |
+| 3 | https://blog.crst.net/postcard-printing-for-product-launches | Product launches | Teasers, announcements, exclusive offers |
+| 4 | https://blog.crst.net/postcard-printing-vs-flyers-conversion | Postcards vs flyers | Comparison, conversion rates, which works better |
+| 5 | https://blog.crst.net/postcard-printing-vs-email-marketing | Postcards vs email | Response rates, tangible vs digital, open rates |
+| 6 | https://blog.crst.net/postcard-printing-response-rate-statistics | Response rate stats | Data-driven, statistics, proof it works |
+| 7 | https://blog.crst.net/postcard-printing-roi-for-local-business | Local business ROI | Cost per lead, trackable results, case studies |
+| 8 | https://blog.crst.net/postcard-printing-vs-digital-ads | Postcards vs digital ads | Ad fatigue, stand out, physical vs screen |
+| 9 | https://blog.crst.net/postcard-printing-for-small-business | Small business guide | Getting started, first campaign, affordable |
+| 10 | https://blog.crst.net/postcard-printing-and-mailing-services | Full-service printing | One-stop shop, print + mail, turnkey |
+| 11 | https://blog.crst.net/eco-friendly-postcard-printing-options | Eco-friendly printing | Recycled paper, sustainable, green business |
+| 12 | https://blog.crst.net/eddm-postcard-printing-cost | EDDM costs | Budget breakdown, USPS savings, per-piece pricing |
+| 13 | https://blog.crst.net/usps-postcard-printing-requirements | USPS requirements | Size specs, postage rates, compliance |
+| 14 | https://blog.crst.net/how-much-does-postcard-printing-cost | Pricing guide | Cost breakdown, bulk discounts, budgeting |
+| 15 | https://blog.crst.net/postcard-printing-software-and-tools | Software/tools | Design tools, templates, DIY options |
+| 16 | https://blog.crst.net/postcard-printing-for-grand-openings | Grand openings | New business, launch events, first impressions |
+| 17 | https://blog.crst.net/affordable-postcard-printing-for-startups | Startup marketing | Bootstrap budget, lean marketing, growth hacks |
+| 18 | https://blog.crst.net/direct-mail-postcard-tracking-methods | Tracking methods | QR codes, unique URLs, call tracking |
+| 19 | https://blog.crst.net/postcard-printing-for-moving-announcements | Moving announcements | We've moved, new location, address change |
+| 20 | https://blog.crst.net/bulk-postcard-printing-with-mailing-service | Bulk + mailing | Volume discounts, full service, large campaigns |
+| 21 | https://blog.crst.net/real-estate-farming-postcard-printing | Real estate farming | Geographic farming, just listed/sold, market updates |
+| 22 | https://blog.crst.net/postcard-printing-for-event-invitations | Event invitations | Weddings, parties, corporate events, save the dates |
+| 23 | https://blog.crst.net/postcard-printing-roi-myths-debunked | ROI myths | Myth-busting, truth about direct mail, facts vs fiction |
+
+---
+
+## PIN CONTENT GUIDELINES
+
+### Title Formula (pick one per pin):
+- "[Number] Ways to [Benefit]" — e.g., "5 Ways Postcards Beat Email Marketing"
+- "Why [Audience] Love [Topic]" — e.g., "Why Smart Gyms Use Postcard Campaigns"
+- "[Topic]: The Complete Guide" — e.g., "EDDM Postcard Costs: The Complete Guide"
+- "Stop [Pain Point], Start [Solution]" — e.g., "Stop Wasting Ad Budget, Start Mailing"
+- "[Surprising Stat] About [Topic]" — e.g., "The 9% Response Rate Secret"
+
+### Description Formula:
+```
+[Hook sentence with keyword]. [1-2 sentences explaining benefit]. [Call to action]. 
+
+Keywords: [3-5 relevant keywords]
+
+#directmail #postcardmarketing #smallbusiness #[niche-specific hashtag]
+```
+
+### Example Pin Entry:
+```csv
+"C:\Users\bryan_57mqris\OneDrive\Desktop\Pins\pin_01_gym-membership.png","https://blog.crst.net/postcard-printing-for-gym-membership-campaigns","5 Postcard Campaigns That Fill Gyms Fast","New year, new members! Learn how smart gym owners use postcard campaigns to drive membership sign-ups when motivation is highest. Get real templates and timing strategies that work. Click to read the full guide! #gymmarketing #fitnessmarketing #directmail #postcards","Direct Mail for Small Business","Colorful postcard design for gym membership campaign featuring fitness imagery and bold text about member acquisition"
+```
+
+---
+
+## FINAL DELIVERABLES
+
+1. **69 PNG images** (1000×1500px each) - saved with clear file names
+2. **1 TXT file** named `crst_pinterest_pins.txt` with all 69 rows (comma-separated, ready to rename to .csv for Ninja Pinner)
+3. **Preview grid** showing all pin designs for review
+
+---
+
+## QUALITY CHECKLIST BEFORE OUTPUT
+
+- [ ] All 69 pins created (23 URLs × 3 each)
+- [ ] Each URL has 3 VISUALLY DIFFERENT pins
+- [ ] All URLs are exactly as provided (no typos)
+- [ ] CSV headers match Ninja Pinner format exactly
+- [ ] All titles under 100 characters
+- [ ] All descriptions under 500 characters
+- [ ] Boards rotate evenly across the 5 options
+- [ ] Images are 1000×1500px
+- [ ] File paths use consistent naming convention
+- [ ] No duplicate content between pins
+
+---
+
+## BEGIN GENERATION
+
+Generate all 69 pins now. Start with the images, then compile the complete CSV.

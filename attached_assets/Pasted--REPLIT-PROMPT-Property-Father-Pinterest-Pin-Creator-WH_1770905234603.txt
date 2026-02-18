@@ -1,0 +1,209 @@
+# REPLIT PROMPT — Property Father Pinterest Pin Creator
+
+## WHAT I NEED
+
+Build a Python + Pillow Pinterest pin generator that creates 25 unique pins for a real estate investor who buys houses for cash on Long Island, NY.
+
+**Business:** The Property Father
+**Website:** thepropertyfather.com
+**Phone:** (516) 548-6558
+**Logo:** I will upload the logo file (The Property Father logo — use it on every pin)
+
+---
+
+## PIN STORAGE — IMPORTANT
+
+All generated pin images MUST be:
+
+1. **Stored on this Replit server** in a `/static/pins/` directory (or `/public/pins/`)
+2. **Served as static files** so each pin is accessible via direct URL like: `https://[this-replit-domain].replit.app/pins/tpf_pillar_01.jpg`
+3. **The Ninja Pinner TXT export must use the full server URLs** as the file paths — NOT local desktop paths
+
+Set up a simple Flask or FastAPI web server (or static file server) so the pins folder is publicly accessible. The app should have:
+- A `/pins/` route that serves all generated pin images
+- A `/download` route to download all pins as a ZIP
+- A `/ninja-pinner.txt` route to download the Ninja Pinner schedule file
+- A simple homepage listing all pins with previews
+
+---
+
+## DESIGN APPROACH
+
+Each pin should look like a UNIQUE, professional social media graphic — NOT a cookie-cutter template. Think real Pinterest pins from real estate brands. Every pin gets:
+
+1. **A different full-bleed background image** — real estate related stock photos (houses, keys, sold signs, neighborhoods, moving, legal docs, money, etc.)
+2. **Bold headline text** overlaid on the image with a semi-transparent dark overlay or gradient so text is readable
+3. **The Property Father logo** in the corner (bottom-left or bottom-right)
+4. **Website + phone number** small at the bottom: thepropertyfather.com | (516) 548-6558
+
+**NO uniform color scheme.** Each pin should feel different — different image, different text placement, different vibe. Some pins can have the text at the top, some in the middle, some at the bottom. Some can have a full dark overlay, some can have a gradient from one side only, some can have a colored bar behind the text. Mix it up so they look like 25 different designs, not 25 copies of the same template.
+
+---
+
+## IMAGE REQUIREMENTS
+
+Download 25 DIFFERENT royalty-free images from Unsplash or Pexels. Each pin gets its own unique image. Use a variety:
+
+- Suburban houses (different styles — colonial, ranch, cape cod, modern)
+- House exterior at different times of day (daylight, golden hour, dusk)
+- For Sale / Sold signs in front yards
+- House keys being handed over
+- Moving boxes and packing
+- Empty rooms / fixer-upper interiors
+- Aerial view of suburban neighborhood
+- Courthouse or legal documents (for divorce/probate themed pins)
+- Calculator with money / financial planning
+- People shaking hands at closing table
+- Distressed or run-down house exterior (for as-is pins)
+- Beautiful Long Island neighborhood street
+- Front door of a home
+- Real estate contract / paperwork on table
+- Family in front of house
+
+Name them image-01.jpg through image-25.jpg. Each pin uses a DIFFERENT image — no repeats.
+
+---
+
+## PIN SPECS
+
+- Dimensions: 1000 x 1500px (Pinterest 2:3 ratio)
+- Format: JPG
+- Text: Clean sans-serif font (Poppins, Montserrat, or similar). Bold for headlines. NO EMOJI, NO UNICODE SYMBOLS — plain text only.
+- Logo: Semi-transparent or solid, placed in corner, not too large — professional watermark style
+
+---
+
+## TEXT OVERLAY STYLES (vary across all 25)
+
+Mix these overlay styles so each pin looks different:
+
+- **Style A:** Full dark overlay (40-60% opacity black) with centered white text
+- **Style B:** Gradient from bottom (dark at bottom fading to clear at top), text at bottom
+- **Style C:** Gradient from top (dark at top fading to clear at bottom), text at top
+- **Style D:** Solid colored bar/banner across middle with text, image visible above and below
+- **Style E:** Left-side gradient (dark left, clear right), text on left side
+- **Style F:** Bottom third solid dark bar, text in the bar, image fills top two-thirds
+
+Rotate through these so no two adjacent pins look the same.
+
+---
+
+## 25 PIN HEADLINES
+
+Each pin gets a unique headline:
+
+```python
+PINS = [
+    {"headline": "6 Reasons Long Island\nHomeowners Sell for Cash", "style": "A", "filename": "tpf_pillar_01"},
+    {"headline": "Need to Sell Your\nLong Island House Fast?", "style": "B", "filename": "tpf_pillar_02"},
+    {"headline": "Divorce? Foreclosure?\nInherited Property?\nYou Have Options", "style": "C", "filename": "tpf_pillar_03"},
+    {"headline": "LI Property Taxes\nAverage Over $10K a Year", "style": "D", "filename": "tpf_pillar_04"},
+    {"headline": "Cash Offer in 24 Hours\nClose in 2 Weeks", "style": "E", "filename": "tpf_pillar_05"},
+    {"headline": "Selling Your House\nDuring Divorce in NY?\nKnow Your Rights", "style": "F", "filename": "tpf_pillar_06"},
+    {"headline": "Inherited a House\non Long Island?", "style": "A", "filename": "tpf_pillar_07"},
+    {"headline": "Facing Foreclosure?\nNY Gives You 90 Days", "style": "B", "filename": "tpf_pillar_08"},
+    {"headline": "Yes You Can Sell\na House with Liens", "style": "C", "filename": "tpf_pillar_09"},
+    {"headline": "Probate Sale on Long Island?\nCash Buyers Close Faster", "style": "D", "filename": "tpf_pillar_10"},
+    {"headline": "Sell As-Is\nNo Repairs Needed", "style": "E", "filename": "tpf_pillar_11"},
+    {"headline": "No Commissions\nNo Closing Costs\nNo Repairs", "style": "F", "filename": "tpf_pillar_12"},
+    {"headline": "Every Month on the Market\nCosts You Over $1000", "style": "A", "filename": "tpf_pillar_13"},
+    {"headline": "Suffolk County Homeowners\nWe Buy Houses for Cash", "style": "B", "filename": "tpf_pillar_14"},
+    {"headline": "Nassau County Home Sellers\nGet a Cash Offer Today", "style": "C", "filename": "tpf_pillar_15"},
+    {"headline": "NY Equitable Distribution\nWhat It Means for Sellers", "style": "D", "filename": "tpf_pillar_16"},
+    {"headline": "Stepped-Up Cost Basis\nCould Save You Thousands", "style": "E", "filename": "tpf_pillar_17"},
+    {"headline": "NY Foreclosure Takes\n12 to 18 Months", "style": "F", "filename": "tpf_pillar_18"},
+    {"headline": "Liens Get Resolved\nat Closing", "style": "A", "filename": "tpf_pillar_19"},
+    {"headline": "3 Simple Steps to Sell\nYour Long Island House", "style": "B", "filename": "tpf_pillar_20"},
+    {"headline": "Skip the Agent\nSell Direct for Cash", "style": "C", "filename": "tpf_pillar_21"},
+    {"headline": "Relocating for Work?\nSell Your Home Fast", "style": "D", "filename": "tpf_pillar_22"},
+    {"headline": "Bad Roof? Foundation Issues?\nSell As-Is", "style": "E", "filename": "tpf_pillar_23"},
+    {"headline": "We Buy Houses in\nSuffolk and Nassau County", "style": "F", "filename": "tpf_pillar_24"},
+    {"headline": "The Property Father\nCash Offers for\nLong Island Homes", "style": "A", "filename": "tpf_pillar_25"},
+]
+```
+
+All pins link to: https://blog.thepropertyfather.com/sell-house-fast-long-island
+Board name: Sell House Fast Long Island
+
+---
+
+## NINJA PINNER EXPORT — CRITICAL
+
+Generate a pipe-delimited TXT file. The file_path column MUST use the live Replit server URL for each pin image.
+
+Format:
+```
+file_path|url|title|description|keywords
+```
+
+**file_path** = the full server URL to the pin image on this Replit, e.g.:
+`https://[this-replit-app-name].replit.app/pins/tpf_pillar_01.jpg`
+
+Use a variable for the base URL so it auto-detects the Replit domain, or let me set it as an environment variable called `REPLIT_URL`.
+
+**url** = https://blog.thepropertyfather.com/sell-house-fast-long-island (same for all 25)
+
+Here is the title, description, and keywords for each pin:
+
+Pin 01|6 Reasons Long Island Homeowners Choose Cash Sales|Going through divorce foreclosure or inherited a property? Here are 6 situations where selling for cash makes more sense than listing with an agent on Long Island. #SellHouseFast #LongIsland #CashHomeBuyer|sell house fast Long Island, cash home buyers, we buy houses Long Island
+
+Pin 02|How to Sell Your Long Island House Fast|Traditional listing taking too long? Every month on the market costs LI homeowners over $1000 in taxes and carrying costs. Learn the faster alternative. #RealEstate #LongIsland #HomeSelling|sell house fast, Long Island real estate, quick home sale
+
+Pin 03|Divorce Foreclosure Inherited Property - You Have Options|Life events that force a fast home sale are stressful enough. Learn how Long Island homeowners handle these situations with cash sales. #HomeSellingTips #LifeChanges #RealEstate|selling house divorce, foreclosure options, inherited property
+
+Pin 04|Long Island Property Taxes Average Over $10K Per Year|While your house sits on the market you are still paying for it. LI taxes insurance and mortgage add up fast. Cash buyers close in weeks. #PropertyTaxes #LongIsland #SellFast|Long Island property taxes, carrying costs, sell house quickly
+
+Pin 05|Cash Offer in 24 Hours Close in 2 Weeks No Repairs|Tell us about your property. Get a cash offer within 24 hours. Close on your timeline as fast as two weeks. No commissions. #CashOffer #NoRepairs #HomeSale|cash offer for house, sell house no repairs, quick closing
+
+Pin 06|Selling Your House During Divorce in New York|NY is an equitable distribution state. The court looks at 13 factors under DRL S236. A cash sale resolves property division fast. #DivorceRealEstate #NewYork #HomeSale|selling house divorce New York, equitable distribution, divorce property
+
+Pin 07|Inherited a House on Long Island What to Do Next|Inheriting a house sounds great until the tax bills arrive. Learn about probate stepped-up cost basis and selling an inherited property fast. #InheritedProperty #LongIsland #EstatePlanning|sell inherited house, Long Island inheritance, probate sale
+
+Pin 08|Facing Foreclosure NY Gives You 90 Days Notice|Under RPAPL S1304 your lender must give 90 days notice. NY is judicial so foreclosure takes 12-18 months. You can still sell during this time. #ForeclosureHelp #NewYork #HomeOwner|foreclosure help New York, RPAPL 1304, stop foreclosure
+
+Pin 09|Can You Sell a House with Liens Yes You Can|Tax liens mechanic liens judgment liens all get resolved at closing through the title company. Liens are paid from sale proceeds. #HomeSelling #Liens #RealEstate|sell house with liens, tax lien sale, title company
+
+Pin 10|Probate Sale on Long Island Cash Buyers Close Faster|Selling through probate requires Surrogate Court approval. A cash buyer closes as soon as the court gives the green light. #ProbateSale #LongIsland #EstateSale|probate sale Long Island, Surrogate Court, estate property
+
+Pin 11|Sell Your House As-Is No Repairs No Renovations|Bad roof foundation issues outdated systems? Selling as-is means the buyer accepts the property in current condition. #SellAsIs #NoRepairs #CashBuyer|sell house as is, no repairs home sale, cash buyer
+
+Pin 12|No Commissions No Closing Costs No Repairs Needed|Sell to a cash buyer and skip the 5-6% agent commission closing cost fees and repair bills. More money in your pocket. #NoCommission #HomeSale #SaveMoney|sell house no commission, no closing costs, save money
+
+Pin 13|Every Month on the Market Costs LI Homeowners $1000+|Property taxes insurance utilities mortgage and maintenance add up to over $1000 per month on Long Island. Cash sale closes in weeks. #CarryingCosts #LongIsland #SellFast|carrying costs home, Long Island expenses, sell fast
+
+Pin 14|Suffolk County Homeowners We Buy Houses for Cash|Selling in Patchogue Babylon Huntington Islip or anywhere in Suffolk County? Cash offers no repairs close on your timeline. #SuffolkCounty #WeBuyHouses #LongIsland|we buy houses Suffolk County, sell house Patchogue, cash buyer
+
+Pin 15|Nassau County Home Sellers Get a Cash Offer Today|We buy houses throughout Nassau County including Hempstead Garden City Mineola and more. Cash offer in 24 hours. #NassauCounty #CashOffer #HomeSellers|we buy houses Nassau County, sell house Nassau, cash buyer
+
+Pin 16|NY Equitable Distribution What It Means for Home Sellers|In a NY divorce the court splits assets based on 13 factors not necessarily 50-50. Know how this affects your house. #NYDivorce #RealEstate #EquitableDistribution|equitable distribution NY, divorce property, New York law
+
+Pin 17|Stepped-Up Cost Basis Could Save You Thousands|Under IRC S1014 inherited property gets a tax basis reset to fair market value at date of death reducing capital gains. #TaxTips #InheritedProperty #RealEstate|stepped up cost basis, inherited property taxes, IRC 1014
+
+Pin 18|NY Foreclosure Takes 12 to 18 Months Through Courts|New York is a judicial foreclosure state. That gives you time to sell protect your credit and keep equity in your home. #ForeclosureFacts #NewYork #HomeOwner|NY foreclosure timeline, judicial foreclosure, sell before foreclosure
+
+Pin 19|House Liens Get Resolved at Closing by Title Company|Title company runs a search identifies all liens calculates amounts and pays them from sale proceeds. Clean deed transfer. #TitleCompany #Liens #Closing|title company liens, closing process, sell house with debt
+
+Pin 20|3 Simple Steps to Sell Your Long Island House|Step 1 Tell us about your property. Step 2 Get a cash offer in 24 hours. Step 3 Close on your timeline. #EasyHomeSale #CashBuyer #LongIsland|sell house 3 steps, easy home sale, cash buyer Long Island
+
+Pin 21|Skip the Agent Skip the Repairs Sell Direct for Cash|No staging no open houses no waiting months. Sell your Long Island home directly to a cash buyer and close in weeks. #SkipTheAgent #DirectSale #CashOffer|sell without agent, direct cash sale, FSBO Long Island
+
+Pin 22|Relocating for Work? Sell Your LI Home Fast|Job transfer and need to sell quickly? Cash sale lets you close on your timeline without waiting for traditional buyers. #Relocating #SellFast #JobTransfer|sell house relocating, job transfer sale, quick sale
+
+Pin 23|Bad Roof or Foundation Issues? Sell As-Is for Cash|Major repairs can cost $15K to $50K or more. Skip the renovation and sell your Long Island home in current condition. #HomeRepairs #SellAsIs #CashBuyer|sell house bad condition, repair costs, as is sale
+
+Pin 24|We Buy Houses in Suffolk and Nassau County for Cash|The Property Father buys homes directly. Any condition any situation. Cash offers no commissions close on your schedule. #WeBuyHouses #LongIsland #CashBuyer|we buy houses Long Island, Suffolk Nassau, any condition
+
+Pin 25|The Property Father Cash Offers for Long Island Homes|Sell your Long Island house fast. Divorce foreclosure inherited property liens probate or sell as-is. We close in as little as 2 weeks. #ThePropertyFather #LongIsland #CashHomeBuyer|The Property Father, Long Island cash buyer, sell house fast
+
+---
+
+## OUTPUT REQUIREMENTS
+
+1. Store all 25 pin JPGs in `/static/pins/` (served publicly)
+2. Generate Ninja Pinner TXT at `/static/ninja-pinner.txt` with server URLs as file paths
+3. Homepage shows all 25 pin previews in a grid
+4. `/download` route serves a ZIP of all pins + the TXT file
+5. Show me 4-5 preview pins before I approve the full batch
+6. Make sure the Replit is set to PUBLIC so the pin URLs are accessible without login
+
+Each pin must be visually distinct — different image, different overlay style, different text placement. They should look like they came from a professional Pinterest marketing agency, not a template generator.

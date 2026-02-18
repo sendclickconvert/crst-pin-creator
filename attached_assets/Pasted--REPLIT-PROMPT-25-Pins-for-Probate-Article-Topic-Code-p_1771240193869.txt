@@ -1,0 +1,90 @@
+# REPLIT PROMPT — 25 Pins for Probate Article
+# Topic Code: probate
+# Blog URL: https://blog.thepropertyfather.com/probate-sales-suffolk-county/
+# Board: Probate Sales Suffolk County
+# Filename Pattern: tpf_probate_01.jpg through tpf_probate_25.jpg
+
+---
+
+## PIN CONFIGS
+
+Generate 25 unique pins at 1000x1500px. Each pin gets a different background image and overlay style. Logo in corner, footer with thepropertyfather.com | (516) 548-6558.
+
+### Image Suggestions (download 25 different images):
+- Courthouse entrance or hallway
+- Legal documents with official seal
+- Gavel on wooden desk
+- Person reviewing estate paperwork
+- Suburban Long Island house exterior
+- Family sitting around a table discussing
+- Attorney at conference table with documents
+- Filing cabinet with labeled folders
+- House keys on top of legal documents
+- Empty house interior ready for sale
+- Surrogate Court building exterior
+- Calculator and financial statements
+- Handshake at closing table
+- Calendar with dates marked
+- Stack of legal files and folders
+- Person signing documents with pen
+- Property deed or title document
+- Moving boxes in empty room
+- Estate attorney meeting with family
+- Mailbox at suburban home
+- Probate court hearing room
+- Real estate contract on table
+- For Sale sign in front of house
+- Hands passing house keys
+- Warm suburban house at golden hour
+
+### Overlay Styles (rotate through these):
+1. Full dark overlay (60% opacity)
+2. Bottom gradient (transparent top to dark bottom)
+3. Top gradient (dark top to transparent bottom)
+4. Center bar (dark horizontal band across middle)
+5. Left gradient (dark left to transparent right)
+6. Bottom bar (solid dark bar bottom third)
+
+### Pin Headlines:
+
+| # | Filename | Headline | Overlay |
+|---|----------|----------|---------|
+| 01 | tpf_probate_01 | Probate Sales in\nSuffolk County\nTimeline and Process Explained | full_dark |
+| 02 | tpf_probate_02 | What Are Letters\nTestamentary\nin New York? | bottom_gradient |
+| 03 | tpf_probate_03 | How Long Does\nProbate Take in\nSuffolk County? | top_gradient |
+| 04 | tpf_probate_04 | Filing a Probate\nPetition in Suffolk\nCounty Surrogate Court | center_bar |
+| 05 | tpf_probate_05 | New York Probate\nFiling Fees\nWhat You Will Pay | left_gradient |
+| 06 | tpf_probate_06 | Letters of\nAdministration\nWhen There Is No Will | bottom_bar |
+| 07 | tpf_probate_07 | Notifying Heirs and\nBeneficiaries\nDuring Probate | full_dark |
+| 08 | tpf_probate_08 | Can You Sell a House\nDuring Probate\nin New York? | bottom_gradient |
+| 09 | tpf_probate_09 | Executor Authority\nto Sell Estate Property\nSCPA 1902 | top_gradient |
+| 10 | tpf_probate_10 | Contested vs\nUncontested Probate\nWhat Is the Difference? | center_bar |
+| 11 | tpf_probate_11 | The Seven Month\nCreditor Window in\nNew York Probate | left_gradient |
+| 12 | tpf_probate_12 | Suffolk County\nSurrogate Court\nWhere to File | bottom_bar |
+| 13 | tpf_probate_13 | Selling Estate\nProperty As-Is\nDuring Probate | full_dark |
+| 14 | tpf_probate_14 | Do You Need a Lawyer\nfor Probate\nin New York? | bottom_gradient |
+| 15 | tpf_probate_15 | Probate and\nProperty Taxes\nWho Pays During the Process? | top_gradient |
+| 16 | tpf_probate_16 | What Happens If\nthe Will\nIs Contested? | center_bar |
+| 17 | tpf_probate_17 | Intestate Succession\nin New York\nWho Inherits the Property? | left_gradient |
+| 18 | tpf_probate_18 | Cash Buyers Can Close\nas Soon as Probate\nApproves the Sale | bottom_bar |
+| 19 | tpf_probate_19 | Executor Fiduciary\nDuty When Selling\nEstate Real Estate | full_dark |
+| 20 | tpf_probate_20 | Listing vs Cash Sale\nfor Probate Property | bottom_gradient |
+| 21 | tpf_probate_21 | Nassau County\nProbate Sales\nHow the Process Differs | top_gradient |
+| 22 | tpf_probate_22 | Clearing Title on\nProbate Property\nBefore Closing | center_bar |
+| 23 | tpf_probate_23 | Multiple Heirs and\nProbate Property\nHow to Reach Agreement | left_gradient |
+| 24 | tpf_probate_24 | We Buy Probate\nProperties on\nLong Island Any Condition | bottom_bar |
+| 25 | tpf_probate_25 | The Property Father\nCash Offers for\nProbate Homes | full_dark |
+
+---
+
+## NINJA PINNER CSV
+
+The Ninja Pinner file is pre-built at `ninja_pinner_tpf_probate.csv`. Format:
+- 9 comma-delimited double-quoted fields
+- No hashtags anywhere
+- Descriptions are 5 keyword phrases separated by periods
+- Alt text hand-written, unique per pin, under 125 characters
+- Board: "Probate Sales Suffolk County" for all 25
+- Date and time fields are EMPTY (no scheduling)
+
+Generate the 25 pin images, save as tpf_probate_01.jpg through tpf_probate_25.jpg in the /pins/ directory.

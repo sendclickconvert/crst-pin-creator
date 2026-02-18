@@ -1,0 +1,90 @@
+# REPLIT PROMPT — 25 Pins for Inherited Property Article
+# Topic Code: inherited
+# Blog URL: https://blog.thepropertyfather.com/sell-inherited-house-new-york/
+# Board: Sell Inherited House New York
+# Filename Pattern: tpf_inherited_01.jpg through tpf_inherited_25.jpg
+
+---
+
+## PIN CONFIGS
+
+Generate 25 unique pins at 1000x1500px. Each pin gets a different background image and overlay style. Logo in corner, footer with thepropertyfather.com | (516) 548-6558.
+
+### Image Suggestions (download 25 different images):
+- Empty house interior with boxes and personal belongings
+- Old Long Island colonial or cape cod home exterior
+- Surrogate Court or courthouse entrance
+- Legal documents and pen on a desk (will, trust, Letters Testamentary)
+- Family looking at old house together
+- House keys and legal paperwork
+- Overgrown yard on vacant property
+- For Sale sign in front of older suburban home
+- Calculator with property tax bill
+- Moving boxes stacked in garage
+- Probate court filing paperwork
+- Elderly hands signing documents
+- Run-down kitchen or bathroom needing renovation
+- Suburban street with older homes (Long Island style)
+- Real estate contract on table with keys
+- Empty living room with hardwood floors
+- Insurance policy document
+- Family photo frames being packed
+- House with deferred maintenance visible
+- Aerial view of Long Island neighborhood
+- Attorney office or conference room
+- Property with code violation notice
+- Old house with new construction nearby
+- Sunset over Long Island suburban street
+- Cash and house keys on closing table
+
+### Overlay Styles (rotate through these):
+1. Full dark overlay (60% opacity)
+2. Bottom gradient (transparent top to dark bottom)
+3. Top gradient (dark top to transparent bottom)
+4. Center bar (dark horizontal band across middle)
+5. Left gradient (dark left to transparent right)
+6. Bottom bar (solid dark bar bottom third)
+
+### Pin Headlines:
+
+| # | Filename | Headline | Overlay |
+|---|----------|----------|---------|
+| 01 | tpf_inherited_01 | How to Sell an\nInherited House\nin New York | full_dark |
+| 02 | tpf_inherited_02 | What Are Letters\nTestamentary and\nWhy You Need Them | bottom_gradient |
+| 03 | tpf_inherited_03 | Inherited a House\non Long Island? | top_gradient |
+| 04 | tpf_inherited_04 | Step-Up in Basis\nExplained for\nInherited Property | center_bar |
+| 05 | tpf_inherited_05 | The Probate Timeline\nin New York\nWhat to Expect | left_gradient |
+| 06 | tpf_inherited_06 | Multiple Heirs\nand One House\nHow to Handle It | bottom_bar |
+| 07 | tpf_inherited_07 | Carrying Costs on an\nInherited House\nAdd Up Fast | full_dark |
+| 08 | tpf_inherited_08 | Can You Sell Before\nProbate Is Complete? | bottom_gradient |
+| 09 | tpf_inherited_09 | Inherited House\nNeeds Major Repairs?\nSell As-Is for Cash | top_gradient |
+| 10 | tpf_inherited_10 | Suffolk County\nProbate Court\nWhat Executors Need to Know | center_bar |
+| 11 | tpf_inherited_11 | Nassau County\nInherited Property\nYour Selling Options | left_gradient |
+| 12 | tpf_inherited_12 | Do You Need a Lawyer\nto Sell an Inherited\nHouse in NY? | bottom_bar |
+| 13 | tpf_inherited_13 | Capital Gains Tax\non Inherited Property\nWhat You Owe | full_dark |
+| 14 | tpf_inherited_14 | Sell an Inherited House\nFast -- Close in\nas Little as 2 Weeks | bottom_gradient |
+| 15 | tpf_inherited_15 | What Happens If\nThere Is No Will\nin New York | top_gradient |
+| 16 | tpf_inherited_16 | Executor Responsibilities\nWhen Selling\nEstate Property | center_bar |
+| 17 | tpf_inherited_17 | Inherited Property\nwith a Mortgage\nWhat Are Your Options | left_gradient |
+| 18 | tpf_inherited_18 | How Cash Buyers Help\nHeirs Sell Inherited\nProperty Quickly | bottom_bar |
+| 19 | tpf_inherited_19 | Vacant Inherited House\nRisks You Need\nto Know About | full_dark |
+| 20 | tpf_inherited_20 | Listing vs Cash Sale\nfor Inherited Property | bottom_gradient |
+| 21 | tpf_inherited_21 | How Long Does Probate\nTake in Suffolk\nCounty New York | top_gradient |
+| 22 | tpf_inherited_22 | Clearing Out an\nInherited House\nWhat You Need to Know | center_bar |
+| 23 | tpf_inherited_23 | Avoiding Family Disputes\nWhen Selling an\nInherited Home | left_gradient |
+| 24 | tpf_inherited_24 | We Buy Inherited Houses\non Long Island\nAny Condition | bottom_bar |
+| 25 | tpf_inherited_25 | The Property Father\nCash Offers for\nInherited Homes | full_dark |
+
+---
+
+## NINJA PINNER TXT
+
+The Ninja Pinner file is pre-built at `ninja_pinner_tpf_inherited.txt`. It follows the updated format:
+- 9 comma-delimited double-quoted fields
+- No hashtags anywhere
+- Descriptions are 5 keyword phrases separated by periods
+- Alt text auto-generated, under 125 characters
+- Board: "Sell Inherited House New York" for all 25
+- Date and time fields are EMPTY (no scheduling)
+
+Generate the 25 pin images, save as tpf_inherited_01.jpg through tpf_inherited_25.jpg in the /pins/ directory, and they'll be served at the URLs already in the Ninja Pinner file.

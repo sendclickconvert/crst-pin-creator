@@ -1,0 +1,74 @@
+# TPF Suffolk County Pins — Generate 25 Pin Images
+
+## ARTICLE INFO
+- **Article:** Selling Your Suffolk County Home for Cash: What to Expect
+- **Blog URL:** https://blog.thepropertyfather.com/selling-your-suffolk-county-home/
+- **Board:** Sell House Fast Suffolk County
+- **Topic Code:** suffolk
+- **Filenames:** tpf_suffolk_01.jpg through tpf_suffolk_25.jpg
+
+## BRAND
+- **Primary Color (Navy):** #1a1a5e
+- **Accent Color (Gold):** #D4AF37
+- **Logo:** Upload TPF logo (white version preferred)
+- **Font:** Bold sans-serif (Impact, Oswald, or Montserrat Black)
+
+## PIN DIMENSIONS
+- 1000x1500px (2:3 ratio, Pinterest optimal)
+
+## 25 PIN HEADLINES
+
+| # | Filename | Headline Text | Overlay Style |
+|---|----------|--------------|---------------|
+| 01 | tpf_suffolk_01 | Selling Your\nSuffolk County Home\nfor Cash | top_gradient |
+| 02 | tpf_suffolk_02 | Suffolk County\nHome Prices Hit\n$680K in 2025 | center_bar |
+| 03 | tpf_suffolk_03 | Skip the $40K\nin Agent Commissions\non Your Home | left_gradient |
+| 04 | tpf_suffolk_04 | Suffolk County\nProperty Taxes Are\n$9,472 a Year | bottom_bar |
+| 05 | tpf_suffolk_05 | 3 Steps to Sell\nYour Suffolk County\nHouse for Cash | full_dark |
+| 06 | tpf_suffolk_06 | Why Suffolk County\nHomeowners Choose\nCash Buyers | bottom_gradient |
+| 07 | tpf_suffolk_07 | Close in 7 Days\nor 60 Days\nYou Pick | top_gradient |
+| 08 | tpf_suffolk_08 | Sell As-Is\nin Suffolk County\nNo Repairs Needed | center_bar |
+| 09 | tpf_suffolk_09 | What a Cash Offer\nLooks Like for\nYour Home | left_gradient |
+| 10 | tpf_suffolk_10 | Suffolk County Homes\nSell in 34 Days\nCash Closes in 7 | bottom_bar |
+| 11 | tpf_suffolk_11 | Divorce Foreclosure\nProbate? Sell Your\nHome Fast | full_dark |
+| 12 | tpf_suffolk_12 | No Open Houses\nNo Showings\nNo Strangers | bottom_gradient |
+| 13 | tpf_suffolk_13 | How Much Equity\nDo You Have\nin 2026? | top_gradient |
+| 14 | tpf_suffolk_14 | Stop Paying $800/Mo\nin Property Taxes\non a House You Dont Want | center_bar |
+| 15 | tpf_suffolk_15 | We Buy Houses\nin Suffolk County\nAny Condition | left_gradient |
+| 16 | tpf_suffolk_16 | Traditional Listing\nvs Cash Sale\nThe Real Numbers | bottom_bar |
+| 17 | tpf_suffolk_17 | Inherited a\nSuffolk County Property?\nWe Can Help | full_dark |
+| 18 | tpf_suffolk_18 | Get a Cash Offer\nin 24 to 48 Hours | bottom_gradient |
+| 19 | tpf_suffolk_19 | Zero Fees\nZero Commissions\nZero Surprises | top_gradient |
+| 20 | tpf_suffolk_20 | Relocating From\nSuffolk County?\nSell Fast | center_bar |
+| 21 | tpf_suffolk_21 | Your Home Could Be\nWorth More Than\nYou Think | left_gradient |
+| 22 | tpf_suffolk_22 | Behind on Payments?\nHere Are Your\nOptions | bottom_bar |
+| 23 | tpf_suffolk_23 | The Real Cost\nof Waiting\nto Sell | full_dark |
+| 24 | tpf_suffolk_24 | Local Cash Buyer\nServing All 10\nSuffolk County Towns | bottom_gradient |
+| 25 | tpf_suffolk_25 | Call 516-548-6558\nFree Cash Offer\nSuffolk County | top_gradient |
+
+## OVERLAY STYLES (rotate through these)
+- **top_gradient** — Dark gradient top third, text at top, image visible below
+- **center_bar** — Dark semi-transparent bar across middle, text centered
+- **left_gradient** — Dark gradient left side, text left-aligned, image right
+- **bottom_bar** — Solid dark bar bottom third, image visible top two-thirds
+- **full_dark** — Full dark overlay at 60% opacity, text centered large
+- **bottom_gradient** — Dark gradient bottom third, text at bottom, image visible above
+
+## BACKGROUND IMAGES
+Use royalty-free suburban Long Island home photos. Rotate through:
+- Ranch-style homes with green lawns
+- Cape Cod style homes
+- Split-level homes typical of Suffolk County
+- Aerial/street views of suburban neighborhoods
+- For sale signs, moving boxes, keys on counter
+- Seasonal mix (some with fall leaves, some spring/summer)
+
+## LOGO PLACEMENT
+- Bottom right corner on every pin
+- Small (roughly 80-100px wide)
+- White version on dark overlays
+
+## OUTPUT
+- Save as tpf_suffolk_01.jpg through tpf_suffolk_25.jpg in /pins/ directory
+- Serve via Express at crst-pin-creator.replit.app/pins/
+- Also generate ninja_pinner_tpf_suffolk.csv in the same format as previous batches

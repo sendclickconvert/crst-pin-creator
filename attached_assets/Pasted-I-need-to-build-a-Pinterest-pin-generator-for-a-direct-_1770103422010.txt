@@ -1,0 +1,91 @@
+I need to build a Pinterest pin generator for a direct mail printing company.
+
+WHAT IT DOES:
+- Takes a CSV of pin data (title, subtitle, tagline, style, blog URL, board)
+- Generates 1000x1500px JPG pins with programmatic backgrounds + text overlays
+- Exports a Ninja Pinner CSV for automated scheduling
+- NO AI image generation — all backgrounds are code-generated (gradients, 
+  geometric patterns, textures)
+
+TECHNICAL REQUIREMENTS:
+- Python with Pillow (PIL)
+- 1000x1500px output, JPG, quality 92
+- Text must be crisp and readable — use proper font rendering
+- Google Fonts integration: download and use Playfair Display (serif headlines),
+  Inter (clean body text), and Bebas Neue (taglines/labels)
+- All text centered and word-wrapped to fit within 840px max width
+
+5 VISUAL STYLE TEMPLATES:
+
+STYLE 1 — "NEO DECO" (Pinterest Predict 2026 trend)
+- Background: Deep navy (#121228) to dark blue (#1E1E3C) gradient
+- Accent: Gold (#D4AF37)
+- Art deco geometric patterns: diamond shapes, fan rays, thin grid lines
+- Gold horizontal rule separators
+- White headline text with subtle dark shadow
+- Gold tagline text, uppercase
+- Best for: design-focused articles, premium/luxury angle pins
+
+STYLE 2 — "POETCORE" (Pinterest Predict 2026 trend)  
+- Background: Warm parchment (#F5EBDC) with paper texture (random dots)
+- Accent: Saddle brown (#8B4513)
+- Decorative stamp-style border (small circles around perimeter)
+- Double inner frame
+- Red wax seal circle element near bottom
+- Serif fonts for headlines
+- Best for: nostalgia angle, "art of mail" pins, vintage appeal
+
+STYLE 3 — "INFOGRAPHIC"
+- Background: Cool gray-blue (#F0F4F8)
+- Accent: Bright blue (#007ACC) 
+- Bold blue header block at top (full width)
+- Dotted grid pattern in body area
+- Horizontal stat bars (varying widths) in lower section
+- Blue footer bar
+- White text on blue, dark text on gray
+- Best for: data/stats pins, comparison pins, "X vs Y" angles
+
+STYLE 4 — "LIFESTYLE" (targets Pinterest's female-majority audience)
+- Background: Soft blush pink (#FFF0F5) to rose (#FFDCE6) gradient
+- Accent: Deep rose (#B43C64)
+- Subtle bokeh circles (semi-transparent pink)
+- Thin vertical accent lines on left and right
+- Warm, aspirational feel
+- Best for: outcome-focused pins, emotional hooks, business growth angle
+
+STYLE 5 — "SEASONAL"
+- Background: Sage green (#C8E6C8) to forest (#AAD2AA) gradient  
+- Accent: Forest green (#3C783C)
+- Organic leaf/branch decorative elements at top
+- Wavy line dividers
+- Circle element (sun/moon) at top center
+- Best for: seasonal campaign pins, spring/summer/holiday hooks
+
+TEXT LAYOUT (all styles):
+- TAG LINE: small, uppercase or decorative, near top (below decorative elements)
+- HEADLINE: large bold, centered, word-wrapped, main visual anchor
+- SUBTITLE: medium, accent color, below headline
+- CTA: small, "Read More at blog.crst.net" near bottom
+- BRAND: tiny "CORNERSTONE SERVICES" at very bottom
+
+INPUT FORMAT (CSV):
+article_num, style, title, subtitle, tagline, blog_url, board, description, alt_text
+
+OUTPUT:
+- Individual JPG files named: pin_[article]_[style]_[variant].jpg
+- Ninja Pinner CSV with columns:
+  filepath, url, title, description, board, date, time, , alt_text
+- Schedule 25 pins/day, staggered 8am-9pm EST, starting from a configurable date
+
+IMPORTANT:
+- Each pin image MUST be visually unique — vary the background patterns slightly
+  using random seeds per pin
+- Use high-quality anti-aliased text rendering
+- Ensure all text is readable on mobile (test at 50% zoom)
+- Include proper Pinterest SEO hashtags in descriptions
+
+Build the full application with:
+1. Pin generator module (backgrounds + text overlay)
+2. CSV input parser
+3. Ninja Pinner CSV exporter with date scheduling
+4. A simple web UI to preview pins before export

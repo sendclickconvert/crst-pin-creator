@@ -1,0 +1,83 @@
+# REPLIT PROMPT — Property Father Pinterest Pins: Article 2 (Divorce)
+
+## WHAT I NEED
+
+Generate 25 unique Pinterest pins for Article 2 — Selling Your Long Island Home During Divorce.
+
+**All specs same as Article 1 batch:**
+- 1000 x 1500px JPG
+- Different stock photo per pin (divorce, legal, house, keys, couples, courthouse, documents)
+- Bold headline text with semi-transparent overlay for readability
+- The Property Father logo in corner
+- Footer: thepropertyfather.com | (516) 548-6558
+- NO EMOJI, NO UNICODE SYMBOLS
+- 6 overlay styles (A-F) rotating so no two adjacent pins look the same
+- Store in /static/pins/ served publicly
+
+## IMAGE SUGGESTIONS FOR THIS BATCH
+
+- Gavel on a desk
+- Wedding rings on legal documents
+- Empty house interior / empty room
+- House keys on a table
+- Person signing documents
+- Suburban house with for sale sign
+- Courthouse exterior
+- Couple sitting apart on couch (silhouette or back view)
+- Moving boxes in hallway
+- Split house concept
+- Calculator with financial documents
+- House exterior at dusk
+- Real estate contract close-up
+- Front door with lockbox
+- Lawyer's desk with paperwork
+- House with sold sign
+- Family photos in boxes
+- Kitchen of empty house
+- Two sets of house keys
+- Legal books / law library
+- Pen signing on dotted line
+- Suburban street
+- House appraisal document
+- Property deed close-up
+- Person looking at house from outside
+
+## 25 PIN HEADLINES
+
+```python
+PINS = [
+    {"headline": "Selling Your House\nDuring Divorce in NY?\nKnow Your Rights", "style": "A", "filename": "tpf_divorce_01"},
+    {"headline": "NY Is an Equitable\nDistribution State\nNot 50/50", "style": "B", "filename": "tpf_divorce_02"},
+    {"headline": "What Happens to\nYour House in a\nNew York Divorce?", "style": "C", "filename": "tpf_divorce_03"},
+    {"headline": "Marital Property vs\nSeparate Property\nKnow the Difference", "style": "D", "filename": "tpf_divorce_04"},
+    {"headline": "Courts Consider\n13 Factors When\nDividing Your Home", "style": "E", "filename": "tpf_divorce_05"},
+    {"headline": "Can You Sell Your\nHouse Before the\nDivorce Is Final?", "style": "F", "filename": "tpf_divorce_06"},
+    {"headline": "Automatic Orders\nFreeze Property Sales\nAfter Filing", "style": "A", "filename": "tpf_divorce_07"},
+    {"headline": "Both Spouses Must\nAgree to Sell\nOnce Divorce Is Filed", "style": "B", "filename": "tpf_divorce_08"},
+    {"headline": "Cash Sale Closes\nin 2 Weeks\nBoth Parties Move On", "style": "C", "filename": "tpf_divorce_09"},
+    {"headline": "Contested Divorce\nCan Take 12 to 24\nMonths on Long Island", "style": "D", "filename": "tpf_divorce_10"},
+    {"headline": "What Is a\nPendente Lite Order?", "style": "E", "filename": "tpf_divorce_11"},
+    {"headline": "Who Gets to Live\nin the House During\nDivorce Proceedings?", "style": "F", "filename": "tpf_divorce_12"},
+    {"headline": "Exclusive Occupancy\nDoes Not Mean\nYou Win the House", "style": "A", "filename": "tpf_divorce_13"},
+    {"headline": "Spouse Buyout\nRequires a Professional\nHome Appraisal", "style": "B", "filename": "tpf_divorce_14"},
+    {"headline": "Deferred Sale?\nBoth Credit Scores\nStay Tied to Mortgage", "style": "C", "filename": "tpf_divorce_15"},
+    {"headline": "Commingling Can Turn\nSeparate Property\nInto Marital Property", "style": "D", "filename": "tpf_divorce_16"},
+    {"headline": "Kitchen Reno with\nJoint Funds?\nThat Changes Everything", "style": "E", "filename": "tpf_divorce_17"},
+    {"headline": "DRL Section 236\nControls Property\nDivision in NY", "style": "F", "filename": "tpf_divorce_18"},
+    {"headline": "Sell the House\nSplit the Equity\nMove On Faster", "style": "A", "filename": "tpf_divorce_19"},
+    {"headline": "No Repairs No Staging\nNo Open Houses\nJust a Cash Offer", "style": "B", "filename": "tpf_divorce_20"},
+    {"headline": "Every Month Unsold\nCosts Both Spouses\nOver $1000", "style": "C", "filename": "tpf_divorce_21"},
+    {"headline": "4 Options for Your\nHouse in a Divorce", "style": "D", "filename": "tpf_divorce_22"},
+    {"headline": "Skip the Agent\nAvoid the Drama\nSell Direct for Cash", "style": "E", "filename": "tpf_divorce_23"},
+    {"headline": "Long Island Divorce?\nWe Buy Houses\nBoth Parties Get Paid", "style": "F", "filename": "tpf_divorce_24"},
+    {"headline": "The Property Father\nHelps Divorcing Couples\nSell Fast for Cash", "style": "A", "filename": "tpf_divorce_25"},
+]
+```
+
+All pins link to: https://blog.thepropertyfather.com/selling-long-island-home-during-divorce/
+Board name: Selling House During Divorce
+
+## OUTPUT
+1. Store all 25 pins in /static/pins/
+2. Generate Ninja Pinner CSV
+3. Show 4-5 previews before full batch

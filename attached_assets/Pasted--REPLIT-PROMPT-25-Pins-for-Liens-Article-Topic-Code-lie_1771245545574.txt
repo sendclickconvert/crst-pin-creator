@@ -1,0 +1,90 @@
+# REPLIT PROMPT — 25 Pins for Liens Article
+# Topic Code: liens
+# Blog URL: https://blog.thepropertyfather.com/sell-house-with-liens-long-island/
+# Board: Sell House with Liens New York
+# Filename Pattern: tpf_liens_01.jpg through tpf_liens_25.jpg
+
+---
+
+## PIN CONFIGS
+
+Generate 25 unique pins at 1000x1500px. Each pin gets a different background image and overlay style. Logo in corner, footer with thepropertyfather.com | (516) 548-6558.
+
+### Image Suggestions (download 25 different images):
+- Stack of legal documents with "LIEN" stamp
+- Property deed or title report on desk
+- County clerk office counter or records room
+- Homeowner reviewing paperwork at kitchen table
+- House with chain and padlock on front door
+- Gavel and legal documents on judge bench
+- Calculator with property tax statement
+- Attorney reviewing title search documents
+- Suburban Long Island home front exterior
+- Contractor tools and unpaid invoice
+- IRS building or federal tax form
+- Title company closing table with documents
+- Magnifying glass over property records
+- Stressed homeowner opening mail at mailbox
+- House keys next to a stack of bills
+- Real estate attorney at conference table
+- County courthouse exterior
+- For Sale sign in front of suburban home
+- Financial documents spread across desk
+- Couple discussing bills at dining table
+- Close-up of property tax bill with overdue stamp
+- Handshake between buyer and seller at closing
+- Moving boxes stacked in empty living room
+- Abstract title report with highlighted sections
+- Warm suburban house at golden hour
+
+### Overlay Styles (rotate through these):
+1. Full dark overlay (60% opacity)
+2. Bottom gradient (transparent top to dark bottom)
+3. Top gradient (dark top to transparent bottom)
+4. Center bar (dark horizontal band across middle)
+5. Left gradient (dark left to transparent right)
+6. Bottom bar (solid dark bar bottom third)
+
+### Pin Headlines:
+
+| # | Filename | Headline | Overlay |
+|---|----------|----------|---------|
+| 01 | tpf_liens_01 | Can You Sell a House\nwith Liens\nin New York? | full_dark |
+| 02 | tpf_liens_02 | Types of Liens\nThat Affect\nLong Island Homeowners | bottom_gradient |
+| 03 | tpf_liens_03 | How Property Tax\nLiens Work\non Long Island | top_gradient |
+| 04 | tpf_liens_04 | Judgment Liens\nin New York\nLast 10 Years | center_bar |
+| 05 | tpf_liens_05 | Mechanic Lien Rules\nin New York\nWhat Homeowners Should Know | left_gradient |
+| 06 | tpf_liens_06 | IRS Tax Liens\nand Selling\nYour Home | bottom_bar |
+| 07 | tpf_liens_07 | Lien Priority Order\nExplained for\nNew York Sellers | full_dark |
+| 08 | tpf_liens_08 | You Pay Liens\nat Closing\nNot Before | bottom_gradient |
+| 09 | tpf_liens_09 | How to Find Out\nIf Your House\nHas Liens | top_gradient |
+| 10 | tpf_liens_10 | Selling with\nMultiple Liens\non Your Property | center_bar |
+| 11 | tpf_liens_11 | What Happens When\nLiens Exceed\nYour Home Value | left_gradient |
+| 12 | tpf_liens_12 | Cash Buyer\nvs Realtor\nWhen You Have Liens | bottom_bar |
+| 13 | tpf_liens_13 | Suffolk County\nLien Search\nHow to Check Your Title | full_dark |
+| 14 | tpf_liens_14 | Nassau County\nProperty Liens\nWhat Sellers Need to Know | bottom_gradient |
+| 15 | tpf_liens_15 | HOA and Water\nDistrict Liens\non Long Island | top_gradient |
+| 16 | tpf_liens_16 | 5 Steps to Sell\na House with Liens\non Long Island | center_bar |
+| 17 | tpf_liens_17 | Why You Need a\nReal Estate Attorney\nfor Lien Payoffs | left_gradient |
+| 18 | tpf_liens_18 | Junior Lien Holders\nOften Accept Less\nThan Full Amount | bottom_bar |
+| 19 | tpf_liens_19 | Tax Lien Sales\nin Suffolk and\nNassau County | full_dark |
+| 20 | tpf_liens_20 | Sell House with Liens\nFast Close\nin 2 Weeks | bottom_gradient |
+| 21 | tpf_liens_21 | Voluntary vs\nInvoluntary Liens\non Your Home | top_gradient |
+| 22 | tpf_liens_22 | New York State\nTax Warrant\nHow It Affects Your Sale | center_bar |
+| 23 | tpf_liens_23 | FSBO with Liens\nWhy It Gets\nComplicated | left_gradient |
+| 24 | tpf_liens_24 | We Buy Houses\nwith Liens\non Long Island | bottom_bar |
+| 25 | tpf_liens_25 | The Property Father\nCash Offers for\nHomes with Liens | full_dark |
+
+---
+
+## NINJA PINNER CSV
+
+The Ninja Pinner file is pre-built at `ninja_pinner_tpf_liens.csv`. Format:
+- 9 comma-delimited double-quoted fields
+- No hashtags anywhere
+- Descriptions are 5 keyword phrases separated by periods
+- Alt text hand-written, unique per pin, under 125 characters
+- Board: "Sell House with Liens New York" for all 25
+- Date and time fields are EMPTY (no scheduling)
+
+Generate the 25 pin images, save as tpf_liens_01.jpg through tpf_liens_25.jpg in the /pins/ directory.
